@@ -67,76 +67,76 @@ The global CPaaS and cloud toll-free number provisioning market is valued at ove
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[libphonenumber (Google)](https://github.com/google/libphonenumber)** [![GitHub stars](https://img.shields.io/github/stars/google/libphonenumber?style=social&color=white)](https://github.com/google/libphonenumber/stargazers)  
+- **[libphonenumber (Google)](https://github.com/google/libphonenumber)** [![GitHub_Stars](https://img.shields.io/github/stars/google/libphonenumber?style=social&color=white)](https://github.com/google/libphonenumber/stargazers)  
   Industry-standard open-source library for parsing, formatting, and validating international and toll-free (`TOLL_FREE` number type) phone numbers across every country.
 
-- **[NetBox](https://github.com/netbox-community/netbox)** [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
+- **[NetBox](https://github.com/netbox-community/netbox)** [![GitHub_Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
   Infrastructure-as-code source of truth (with telecom/circuit plugins) for tracking carrier trunks, RespOrg allocations, and enterprise DID number blocks.
 
-- **[Asterisk](https://github.com/asterisk/asterisk)** [![GitHub stars](https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white)](https://github.com/asterisk/asterisk/stargazers)  
+- **[Asterisk](https://github.com/asterisk/asterisk)** [![GitHub_Stars](https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white)](https://github.com/asterisk/asterisk/stargazers)  
   Foundational open-source PBX and telephony toolkit enabling customizable toll-free DID inbound routing, IVR auto-attendants, queues, and PJSIP trunking.
 
-- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** [![GitHub stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
+- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
   Software-defined open-source telecom stack supporting high-density toll-free inbound DID routing, XML/JSON dialplans, multi-tenancy, and WebRTC/SIP bridging.
 
-- **[Fonoster](https://github.com/fonoster/fonoster)** [![GitHub stars](https://img.shields.io/github/stars/fonoster/fonoster?style=social&color=white)](https://github.com/fonoster/fonoster/stargazers)  
+- **[Fonoster](https://github.com/fonoster/fonoster)** [![GitHub_Stars](https://img.shields.io/github/stars/fonoster/fonoster?style=social&color=white)](https://github.com/fonoster/fonoster/stargazers)  
   Open-source programmable telecommunications platform (Twilio alternative) featuring REST APIs and SDKs for managing numbers, SIP trunks, domains, and programmable voice applications.
 
-- **[Kamailio](https://github.com/kamailio/kamailio)** [![GitHub stars](https://img.shields.io/github/stars/kamailio/kamailio?style=social&color=white)](https://github.com/kamailio/kamailio/stargazers)  
+- **[Kamailio](https://github.com/kamailio/kamailio)** [![GitHub_Stars](https://img.shields.io/github/stars/kamailio/kamailio?style=social&color=white)](https://github.com/kamailio/kamailio/stargazers)  
   Carrier-grade open-source SIP server with `dispatcher`, `carrierroute`, `drouting`, and `alias_db` modules for high-volume toll-free DID routing and least-cost routing (LCR).
 
-- **[FreeRADIUS](https://github.com/FreeRADIUS/freeradius-server)** [![GitHub stars](https://img.shields.io/github/stars/FreeRADIUS/freeradius-server?style=social&color=white)](https://github.com/FreeRADIUS/freeradius-server/stargazers)  
+- **[FreeRADIUS](https://github.com/FreeRADIUS/freeradius-server)** [![GitHub_Stars](https://img.shields.io/github/stars/FreeRADIUS/freeradius-server?style=social&color=white)](https://github.com/FreeRADIUS/freeradius-server/stargazers)  
   High-performance AAA (Authentication, Authorization, and Accounting) server for SIP proxy integration during toll-free call origination and billing.
 
-- **[HOMER (SIPCAPTURE)](https://github.com/sipcapture/homer)** [![GitHub stars](https://img.shields.io/github/stars/sipcapture/homer?style=social&color=white)](https://github.com/sipcapture/homer/stargazers)  
+- **[HOMER (SIPCAPTURE)](https://github.com/sipcapture/homer)** [![GitHub_Stars](https://img.shields.io/github/stars/sipcapture/homer?style=social&color=white)](https://github.com/sipcapture/homer/stargazers)  
   Open-source SIP capture and observability platform for troubleshooting inbound toll-free SIP `INVITE` signaling, carrier 4xx/5xx failures, and post-dial delay.
 
-- **[Kazoo (2600Hz)](https://github.com/2600hz/kazoo)** [![GitHub stars](https://img.shields.io/github/stars/2600hz/kazoo?style=social&color=white)](https://github.com/2600hz/kazoo/stargazers)  
+- **[Kazoo (2600Hz)](https://github.com/2600hz/kazoo)** [![GitHub_Stars](https://img.shields.io/github/stars/2600hz/kazoo?style=social&color=white)](https://github.com/2600hz/kazoo/stargazers)  
   Distributed, multi-tenant open-source cloud telecom platform featuring granular number lifecycle states (`available`, `reserved`, `in_service`, `port_in`), carrier modules, and REST APIs.
 
-- **[OpenSIPS](https://github.com/OpenSIPS/opensips)** [![GitHub stars](https://img.shields.io/github/stars/OpenSIPS/opensips?style=social&color=white)](https://github.com/OpenSIPS/opensips/stargazers)  
+- **[OpenSIPS](https://github.com/OpenSIPS/opensips)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenSIPS/opensips?style=social&color=white)](https://github.com/OpenSIPS/opensips/stargazers)  
   Enterprise open-source SIP proxy and Session Border Controller featuring dynamic routing (`drouting`), dialplan translation, and multi-carrier toll-free trunk orchestration.
 
-- **[Jambonz](https://github.com/jambonz/jambonz-api-server)** [![GitHub stars](https://img.shields.io/github/stars/jambonz/jambonz-api-server?style=social&color=white)](https://github.com/jambonz/jambonz-api-server/stargazers)  
+- **[Jambonz](https://github.com/jambonz/jambonz-api-server)** [![GitHub_Stars](https://img.shields.io/github/stars/jambonz/jambonz-api-server?style=social&color=white)](https://github.com/jambonz/jambonz-api-server/stargazers)  
   Open-source CPaaS voice gateway built for telecom carriers and enterprises to assign DIDs/toll-free numbers, configure SIP trunks, and route calls via WebSockets or webhooks.
 
-- **[RTPEngine](https://github.com/sipwise/rtpengine)** [![GitHub stars](https://img.shields.io/github/stars/sipwise/rtpengine?style=social&color=white)](https://github.com/sipwise/rtpengine/stargazers)  
+- **[RTPEngine](https://github.com/sipwise/rtpengine)** [![GitHub_Stars](https://img.shields.io/github/stars/sipwise/rtpengine?style=social&color=white)](https://github.com/sipwise/rtpengine/stargazers)  
   Kernel-space RTP media proxy for high-throughput transcoding and SRTP bridging behind SIP toll-free gateways.
 
-- **[FusionPBX](https://github.com/fusionpbx/fusionpbx)** [![GitHub stars](https://img.shields.io/github/stars/fusionpbx/fusionpbx?style=social&color=white)](https://github.com/fusionpbx/fusionpbx/stargazers)  
+- **[FusionPBX](https://github.com/fusionpbx/fusionpbx)** [![GitHub_Stars](https://img.shields.io/github/stars/fusionpbx/fusionpbx?style=social&color=white)](https://github.com/fusionpbx/fusionpbx/stargazers)  
   Multi-tenant open-source web management platform for FreeSWITCH featuring visual DID/toll-free number inventory management, inbound destination routing, and ring groups.
 
-- **[FreePBX](https://github.com/FreePBX/framework)** [![GitHub stars](https://img.shields.io/github/stars/FreePBX/framework?style=social&color=white)](https://github.com/FreePBX/framework/stargazers)  
+- **[FreePBX](https://github.com/FreePBX/framework)** [![GitHub_Stars](https://img.shields.io/github/stars/FreePBX/framework?style=social&color=white)](https://github.com/FreePBX/framework/stargazers)  
   Widely deployed open-source GUI for Asterisk offering structured Inbound Routes for toll-free DIDs, time-based routing, IVRs, and trunk failover.
 
-- **[Wazo Platform](https://github.com/wazo-platform/wazo-platform)** [![GitHub stars](https://img.shields.io/github/stars/wazo-platform/wazo-platform?style=social&color=white)](https://github.com/wazo-platform/wazo-platform/stargazers)  
+- **[Wazo Platform](https://github.com/wazo-platform/wazo-platform)** [![GitHub_Stars](https://img.shields.io/github/stars/wazo-platform/wazo-platform?style=social&color=white)](https://github.com/wazo-platform/wazo-platform/stargazers)  
   Open-source, API-first programmable telecom engine built atop Asterisk and Kamailio providing multi-tenant DID/number provisioning APIs and UCaaS/CPaaS workflows.
 
-- **[CGRateS](https://github.com/cgrates/cgrates)** [![GitHub stars](https://img.shields.io/github/stars/cgrates/cgrates?style=social&color=white)](https://github.com/cgrates/cgrates/stargazers)  
+- **[CGRateS](https://github.com/cgrates/cgrates)** [![GitHub_Stars](https://img.shields.io/github/stars/cgrates/cgrates?style=social&color=white)](https://github.com/cgrates/cgrates/stargazers)  
   Real-time enterprise telecom rating and charging engine supporting toll-free reverse-charge billing, per-second/per-minute CDR rating, and carrier cost optimization.
 
-- **[Drachtio](https://github.com/drachtio/drachtio-server)** [![GitHub stars](https://img.shields.io/github/stars/drachtio/drachtio-server?style=social&color=white)](https://github.com/drachtio/drachtio-server/stargazers)  
+- **[Drachtio](https://github.com/drachtio/drachtio-server)** [![GitHub_Stars](https://img.shields.io/github/stars/drachtio/drachtio-server?style=social&color=white)](https://github.com/drachtio/drachtio-server/stargazers)  
   High-performance Node.js-controlled SIP server framework allowing developers to build custom programmatic toll-free call routing and carrier gateway logic.
 
-- **[SIPp](https://github.com/sipp/sipp)** [![GitHub stars](https://img.shields.io/github/stars/sipp/sipp?style=social&color=white)](https://github.com/sipp/sipp/stargazers)  
+- **[SIPp](https://github.com/sipp/sipp)** [![GitHub_Stars](https://img.shields.io/github/stars/sipp/sipp?style=social&color=white)](https://github.com/sipp/sipp/stargazers)  
   Open-source SIP traffic generator for load-testing toll-free inbound call routing, IVR concurrency, and carrier failover scenarios.
 
-- **[MikoPBX](https://github.com/mikopbx/Core)** [![GitHub stars](https://img.shields.io/github/stars/mikopbx/Core?style=social&color=white)](https://github.com/mikopbx/Core/stargazers)  
+- **[MikoPBX](https://github.com/mikopbx/Core)** [![GitHub_Stars](https://img.shields.io/github/stars/mikopbx/Core?style=social&color=white)](https://github.com/mikopbx/Core/stargazers)  
   Modern, Docker-ready open-source IP PBX built on Asterisk with a clean REST API and web UI for configuring SIP trunks and inbound toll-free routing.
 
-- **[Routr](https://github.com/fonoster/routr)** [![GitHub stars](https://img.shields.io/github/stars/fonoster/routr?style=social&color=white)](https://github.com/fonoster/routr/stargazers)  
+- **[Routr](https://github.com/fonoster/routr)** [![GitHub_Stars](https://img.shields.io/github/stars/fonoster/routr?style=social&color=white)](https://github.com/fonoster/routr/stargazers)  
   Lightweight, cloud-native open-source SIP proxy, registrar, and location server engineered for routing DIDs and numbers across multi-tenant VoIP networks.
 
-- **[MagnusBilling](https://github.com/magnussolution/magnusbilling7)** [![GitHub stars](https://img.shields.io/github/stars/magnussolution/magnusbilling7?style=social&color=white)](https://github.com/magnussolution/magnusbilling7/stargazers)  
+- **[MagnusBilling](https://github.com/magnussolution/magnusbilling7)** [![GitHub_Stars](https://img.shields.io/github/stars/magnussolution/magnusbilling7?style=social&color=white)](https://github.com/magnussolution/magnusbilling7/stargazers)  
   Open-source telecom billing and DID provisioning platform combining Asterisk and PHP/ExtJS to assign toll-free numbers, manage SIP trunks, and automate recurring DID billing.
 
-- **[ASTPP](https://github.com/iNextrix/ASTPP)** [![GitHub stars](https://img.shields.io/github/stars/iNextrix/ASTPP?style=social&color=white)](https://github.com/iNextrix/ASTPP/stargazers)  
+- **[ASTPP](https://github.com/iNextrix/ASTPP)** [![GitHub_Stars](https://img.shields.io/github/stars/iNextrix/ASTPP?style=social&color=white)](https://github.com/iNextrix/ASTPP/stargazers)  
   Open-source VoIP billing, DID inventory management, and switching solution built on FreeSWITCH for provisioning toll-free numbers, rating calls, and managing resellers.
 
-- **[dSIPRouter](https://github.com/dOpensource/dsiprouter)** [![GitHub stars](https://img.shields.io/github/stars/dOpensource/dsiprouter?style=social&color=white)](https://github.com/dOpensource/dsiprouter/stargazers)  
+- **[dSIPRouter](https://github.com/dOpensource/dsiprouter)** [![GitHub_Stars](https://img.shields.io/github/stars/dOpensource/dsiprouter?style=social&color=white)](https://github.com/dOpensource/dsiprouter/stargazers)  
   Open-source web GUI and API wrapper for Kamailio and RTPEngine simplifying SIP trunking, carrier DID mapping, and Microsoft Teams/PBX routing.
 
-- **[Siremis](https://github.com/asipto/siremis)** [![GitHub stars](https://img.shields.io/github/stars/asipto/siremis?style=social&color=white)](https://github.com/asipto/siremis/stargazers)  
+- **[Siremis](https://github.com/asipto/siremis)** [![GitHub_Stars](https://img.shields.io/github/stars/asipto/siremis?style=social&color=white)](https://github.com/asipto/siremis/stargazers)  
   Open-source web management interface for Kamailio enabling administrators to manage DID aliases, routing tables, ACLs, and accounting records.
 
 
